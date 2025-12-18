@@ -1,0 +1,261 @@
+
+
+
+
+
+
+
+/* Мобільні стилі */
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-image: url("https://media.istockphoto.com/id/1169509202/de/foto/weihnachten-hintergrund-kopieren-sie-den-speicherplatz.jpg?s=2048x2048&w=is&k=20&c=s5YMtOGo7Jpxf33qE86yaFJTkZEx-_OJ6NF1Fgn3gaI=");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        font-family: "Roboto", sans-serif;
+        padding: 10px;
+      }
+
+      .upload-container {
+        margin: 10px auto;
+        border-radius: 15px;
+        font-family: Arial, sans-serif;
+        border: 2px solid #ddd;
+        padding: 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        max-width: 100%;
+        text-align: left;
+        opacity: 0.95;
+        background-color: rgb(255, 235, 193);
+        backdrop-filter: blur(5px);
+      }
+
+      .content-wrapper {
+        display: block;
+      }
+
+      .form-section {
+        width: 100%;
+      }
+
+      .my-download {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        border: 2px solid #333;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        margin: 0 auto 15px auto;
+        display: block;
+      }
+
+      h2 {
+        margin: 0 0 15px 0;
+        text-align: center;
+        font-size: 1.5em;
+      }
+
+      form {
+        font-size: 16px;
+        line-height: 1.5;
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .div_02 {
+        width: 100%;
+        max-width: 400px;
+        text-align: left;
+      }
+
+      label {
+        font-weight: 700;
+        display: block;
+        margin-bottom: 5px;
+        font-size: 14px;
+        text-align: left;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid #181845;
+        border-radius: 8px;
+        background-color: #dedef7;
+        font-weight: bold;
+        font-size: 14px;
+        margin: 0;
+      }
+
+      textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .custom-button {
+        display: block;
+        width: 100%;
+        max-width: 200px;
+        padding: 12px 20px;
+        font-size: 18px;
+        border: 3px solid #181845;
+        border-radius: 10px;
+        text-align: center;
+        text-decoration: none;
+        font-family: "Comic Sans MS", sans-serif;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(255, 255, 255, 0.5);
+        color: #181845;
+        background: white;
+        margin: 20px auto;
+      }
+
+      .custom-button:hover {
+        background-color: #181845;
+        color: #f7f8f4;
+        transform: translateY(-3px);
+      }
+
+      .arrow-container {
+        transition: transform 0.3s;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 20px 0;
+        padding: 10px;
+        background: rgba(255, 255, 255, 0.7);
+        border-radius: 8px;
+      }
+
+      .arrow-image {
+        width: 20px;
+        height: auto;
+        transition: transform 0.3s;
+      }
+
+      .arrow-rotated {
+        transform: rotate(90deg);
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      #text-content {
+        padding: 15px;
+        background: rgba(255, 255, 255, 0.8);
+        border-radius: 10px;
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.4;
+      }
+
+      .input-error {
+        border: 2px solid red;
+        background-color: #ffe6e6;
+      }
+
+      .response-error {
+        color: red;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      /* Адаптивність для планшетів comps */
+      @media (min-width: 768px) {
+        body {
+          padding: 20px;
+        }
+
+        .upload-container {
+          padding: 25px;
+          max-width: 900px;
+        }
+
+        .content-wrapper {
+          display: flex;
+          gap: 30px;
+          align-items: flex-start;
+        }
+
+        .form-section {
+          flex: 1;
+        }
+
+        .image-section {
+          flex-shrink: 0;
+          width: 300px;
+        }
+
+        .my-download {
+          width: 300px;
+          margin: 0;
+          float: none;
+        }
+
+        h2 {
+          text-align: left;
+          margin-left: 0;
+        }
+
+        .custom-button {
+          margin: 30px 0 0 0;
+        }
+      }
+
+      /* Великі екрани */
+      @media (min-width: 1024px) {
+        .upload-container {
+          max-width: 1000px;
+          margin: 20px auto;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .my-download {
+          display: none;
+        }
+
+        .upload-container {
+          width: 80%;
+        }
+      }
+
+      /* Дуже маленькі екрани */
+      @media (max-width: 360px) {
+        body {
+          padding: 5px;
+        }
+
+        .upload-container {
+          padding: 10px;
+        }
+
+        input,
+        textarea {
+          padding: 10px;
+          font-size: 12px;
+        }
+
+        .custom-button {
+          font-size: 16px;
+          padding: 10px 15px;
+        }
+      }

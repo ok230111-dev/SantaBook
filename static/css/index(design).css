@@ -1,0 +1,222 @@
+
+
+
+
+
+
+
+
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Georgia", serif;
+        background: linear-gradient(135deg, #fff5f5 0%, #e6f7ff 100%);
+        color: #2c3e50;
+        line-height: 1.6;
+        padding: 20px;
+        min-height: 100vh;
+        background-image: url('https://media.istockphoto.com/id/1169509202/de/foto/weihnachten-hintergrund-kopieren-sie-den-speicherplatz.jpg?s=2048x2048&w=is&k=20&c=s5YMtOGo7Jpxf33qE86yaFJTkZEx-_OJ6NF1Fgn3gaI=');
+      }
+
+      .video {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        margin-bottom: 2%;
+      }
+
+      .magic-container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: rgb(255, 235, 193);
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .magic-container::before {
+        content: "";
+        position: absolute;
+        top: -50px;
+        right: -50px;
+        width: 100px;
+        height: 100px;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ff6b6b"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2z"/></svg>');
+        opacity: 0.1;
+        transform: rotate(15deg);
+      }
+
+      .santa-header {
+        text-align: center;
+        margin-bottom: 40px;
+        position: relative;
+      }
+
+      .santa-title {
+        font-size: 3em;
+        color: #e74c3c;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        font-weight: bold;
+      }
+
+      .section {
+        margin-bottom: 30px;
+        padding: 25px;
+        background: #fcf7e9;
+        border-radius: 15px;
+        border-left: 5px solid #3498db;
+        transition: transform 0.3s ease;
+      }
+
+      .section:hover {
+        transform: translateX(10px);
+      }
+
+      .section.rules {
+        border-left-color: #e74c3c;
+        background: #fdefef;
+      }
+
+      .section.importance {
+        border-left-color: #2ecc71;
+        background: #f0fff4;
+      }
+
+      .section.creative {
+        border-left-color: #f39c12;
+        background: #fffaf0;
+      }
+
+      h2 {
+        color: #2c3e50;
+        margin-bottom: 15px;
+        font-size: 1.8em;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      h2::before {
+        content: "🎄";
+        font-size: 1.2em;
+      }
+
+      h3 {
+        color: #e74c3c;
+        margin: 20px 0 10px 0;
+        font-size: 1.3em;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      h3::before {
+        content: "🎁";
+      }
+
+      p {
+        margin-bottom: 15px;
+        font-size: 1.1em;
+        text-align: justify;
+      }
+
+      ul {
+        margin: 15px 0;
+        padding-left: 25px;
+      }
+
+      li {
+        margin-bottom: 10px;
+        position: relative;
+        padding-left: 10px;
+      }
+
+      li::before {
+        content: "❄️";
+        position: absolute;
+        left: -20px;
+      }
+
+      .cta-button {
+        display: inline-block;
+        background: linear-gradient(135deg, #e74c3c, #c0392b);
+        color: white;
+        padding: 15px 30px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.2em;
+        margin-top: 20px;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+      }
+
+      .cta-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(231, 76, 60, 0.4);
+      }
+
+      .magic-sparkle {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 1.5em;
+        animation: sparkle 2s infinite;
+      }
+
+      @keyframes sparkle {
+        0%,
+        100% {
+          opacity: 0.7;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.1);
+        }
+      }
+
+      @media (max-width: 1024px) {
+        .magic-container{
+            width: 70%;
+            max-width: 1000px;
+        }
+
+        .santa-title {
+          font-size: 2.5em;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .magic-container {
+          width: 80%;
+          padding: 20px;
+        }
+
+        .santa-title {
+          font-size: 2em;
+        }
+
+        h2 {
+          font-size: 1.5em;
+        }
+      }
+
+      @media (max-width: 550px) {
+        .video {
+            width: 90%;
+            margin-bottom: 5%;
+        }
+      }
+
+      @media (max-width: 450px) {
+        .magic-container {
+            width: 90%;
+        }
+      }

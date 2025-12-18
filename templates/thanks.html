@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="{{ url_for('static', filename='favicon.ico') }}"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="{{ url_for('static', filename='favicon-16x16.png') }}"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="{{ url_for('static', filename='favicon-32x32.png') }}"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="{{ url_for('static', filename='apple-touch-icon.png') }}"
+    />
+    <title>Thank you!</title>
+    <style>
+      /* Скидання стилів для всіх елементів */
+      * {
+        /* margin: 0;*/
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Arial", sans-serif;
+      }
+
+      /* Тло сторінки */
+      body {
+        background-image: url("https://media.istockphoto.com/id/1169509202/de/foto/weihnachten-hintergrund-kopieren-sie-den-speicherplatz.jpg?s=2048x2048&w=is&k=20&c=s5YMtOGo7Jpxf33qE86yaFJTkZEx-_OJ6NF1Fgn3gaI=");
+        justify-content: center;
+        height: 100vh;
+        overflow: hidden;
+        text-align: center;
+        color: #333;
+      }
+
+      /* Блок із повідомленням */
+      .message-box {
+        text-align: center;
+        margin: 0;
+        max-width: 600px;
+        width: 90%;
+        padding: 40px;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        position: absolute; /* або fixed */
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+      }
+
+      /* Текстове оформлення */
+      .message-box p {
+        font-size: 1.5rem;
+        line-height: 1.6;
+        color: #555;
+      }
+
+      /* Анімація появи */
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(-50px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Сніжинки */
+      .snowflake {
+        color: white;
+        font-size: 2rem;
+        opacity: 0.8;
+        position: absolute;
+        top: -50px;
+        animation: fall 10s linear infinite;
+        z-index: 1;
+      }
+
+      .home-link {
+        display: inline-block;
+        padding: 15px 30px;
+        background: linear-gradient(135deg, #e74c3c, #c0392b);
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        font-family: "Comic Sans MS", sans-serif;
+        font-weight: bold;
+        font-size: 18px;
+        text-align: center;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+        margin-top: 20px;
+      }
+
+      .home-link:hover {
+        cursor: pointer;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(231, 76, 60, 0.4);
+        background: linear-gradient(135deg, #c0392b, #a53125);
+      }
+
+      .home-link:active {
+        transform: translateY(-1px);
+        box-shadow: 0 3px 10px rgba(231, 76, 60, 0.3);
+      }
+
+      /* Анімація падіння сніжинок */
+      @keyframes fall {
+        0% {
+          top: -10%;
+          left: 0;
+          opacity: 1;
+        }
+        100% {
+          top: 110%;
+          left: 50%;
+          right: 50%;
+          opacity: 0;
+        }
+      }
+
+      /* Рандомізація швидкості падіння сніжинок */
+      .snowflake:nth-child(odd) {
+        animation-duration: 12s;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Блок із повідомленням -->
+    <div class="message-box">
+      <p>
+        🎅Thank you for your letter!<br />
+        Santa's office will forward it!<br />
+        We hope your wishes come true! 🎁
+      </p>
+      <a href="/" class="home-link">To First Site</a>
+    </div>
+
+    <!-- Сніжинки для краси -->
+    <div class="snowflake" style="right: 10%; animation-delay: 0s">❄</div>
+    <div class="snowflake" style="left: 20%; animation-delay: 2s">❄</div>
+    <div class="snowflake" style="right: 30%; animation-delay: 4s">❄</div>
+    <div class="snowflake" style="left: 40%; animation-delay: 6s">❄</div>
+    <div class="snowflake" style="right: 50%; animation-delay: 1s">❄</div>
+    <div class="snowflake" style="left: 60%; animation-delay: 3s">❄</div>
+    <div class="snowflake" style="right: 70%; animation-delay: 5s">❄</div>
+    <div class="snowflake" style="left: 80%; animation-delay: 7s">❄</div>
+    <div class="snowflake" style="right: 90%; animation-delay: 2s">❄</div>
+    <div class="snowflake" style="left: 95%; animation-delay: 4s">❄</div>
+  </body>
+</html>

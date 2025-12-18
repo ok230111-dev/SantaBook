@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Letter to Santa</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/index(design).css') }}"
+    />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="{{ url_for('static', filename='favicon.ico') }}"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="{{ url_for('static', filename='favicon-16x16.png') }}"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="{{ url_for('static', filename='favicon-32x32.png') }}"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="{{ url_for('static', filename='apple-touch-icon.png') }}"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="magic-container">
+      <div class="santa-header">
+        <h1 class="santa-title">Write Your Letter to Santa!</h1>
+      </div>
+      <video autoplay muted controls width="60%" class="video">
+        <source
+          src="https://media.istockphoto.com/id/1286844082/de/video/headshot-blick-auf-die-kamera-gl%C3%BCcklich-alte-b%C3%A4rtige-weihnachtsmann-tr%C3%A4gt-kost%C3%BCm-und-winken.mp4?s=mp4-640x640-is&k=20&c=uZTgar6R4bVvB0R9gSDVMCgOkQoGpY_8uiknxAUI5q8="
+          type="video/mp4"
+        />
+        Your browser does not support video playback.
+      </video>
+      <div class="section">
+        <p>
+          Welcome to this magical website where you can send your letters to
+          Santa! Right now is the perfect moment to share your dreams and wishes
+          with Santa.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Write Your Letter!</h2>
+        <p>
+          Santa is always curious to know what you would like to receive for the
+          holidays. Use the form on the next page to write your letter:
+        </p>
+
+        <a href="{{ url_for('upload') }}" id="button_index" class="cta-button"
+          >Write a Letter to Santa ✨</a
+        >
+      </div>
+
+      <div class="section rules">
+        <h3>Rules:</h3>
+        <ul>
+          <li><strong>Be kind and polite!</strong></li>
+          <li>
+            <strong>Write sincerely:</strong> Santa loves receiving letters from
+            you!
+          </li>
+          <li>
+            <strong>Add a little magic</strong> – tell him about your dreams!
+          </li>
+        </ul>
+      </div>
+
+      <div class="section importance">
+        <h3>Why Is This Important?</h3>
+        <p>
+          Santa is always happy to know what matters to you. Your letters
+          inspire him to do good deeds, and he tries his best to make your
+          wishes come true.
+        </p>
+        <p>
+          Remember, the holidays are not just about gifts—they are about love,
+          joy, and kindness.
+        </p>
+      </div>
+
+      <div class="section creative">
+        <h3>Leave Your Letters!</h3>
+        <p>
+          Be creative! Write your letters to Santa – and he will definitely read
+          them.
+        </p>
+      </div>
+
+      <div class="magic-sparkle">
+        ⭐️ The Magic of the New Year Is Already Here! ⭐️
+      </div>
+    </div>
+  </body>
+</html>
